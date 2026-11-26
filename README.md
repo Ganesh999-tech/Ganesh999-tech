@@ -1,52 +1,34 @@
-⚡ System.init(Ganesh_Yerramsetti)
+# Hi, I'm Ganesh 👋
 
-Probing the unknown and identifying the governing equations of uncertainty.
+Embedded systems & measurement engineer in Munich. I build sensing and control systems that work on real hardware, from the sensor front end through the firmware to the data.
 
-    Current_Orbit: ME AIMS @ Hochschule Coburg 🇩🇪 ➔ USST Shanghai 🇨🇳
+- 🎓 M.Eng Analytical Instruments, Measurement & Sensor Technology, Hochschule Coburg (exchange semester at USST Shanghai, 2026)
+- 🚀 Embedded Systems Engineer Intern @ Elara Aerospace: 4–20 mA pressure calibration up to 200 bar, PI valve control on STM32N6 under ThreadX RTOS, Ethernet telemetry
+- 🔍 Open to internships, working-student roles, full-time roles from April 2027 and PhD positions
 
-    Trajectory: Full-Stack Sensor Systems Engineer
+## Featured projects
 
-    Core_Philosophy: "From Silicon to Signal—Identifying the physics of the unknown."
+| Project | What it shows | Stack |
+|---|---|---|
+| [fedsense](https://github.com/Ganesh999-tech/fedsense) | Federated learning across sensor sites; per-site calibration lifts FedAvg from 70.1% to 90.8% on unseen data | Python, PyTorch |
+| [BMI270-Thermal-Drift-Compensation](https://github.com/Ganesh999-tech/BMI270-Thermal-Drift-Compensation) | IMU drift characterised from 13–50 °C and compensated in real-time firmware | C, STM32H743, MATLAB |
+| [SINDy Mass Depletion](https://github.com/Ganesh999-tech/Sparse-Identification-of-Nonlinear-Dynamics-for-Mass-Depletion) | Data-driven identification of mass depletion in a simulated aircraft | MATLAB, SINDy |
+| [SINDy-Pendulum-Discovery](https://github.com/Ganesh999-tech/SINDy-Pendulum-Discovery) | Pendulum equation of motion discovered from raw smartphone gyroscope data | MATLAB, SINDy |
+| [Lunar thermal anomaly detection](https://github.com/Ganesh999-tech/Guidance_Navigation_Control) | Isolation Forest on Chandrayaan-3 ChaSTE lunar surface temperature data | MATLAB, ML |
+| [Computer_Based_Measurement_Control](https://github.com/Ganesh999-tech/Computer_Based_Measurement_Control) | Automated V–I characterisation of instruments over SCPI | Python, PyVISA, PyQt |
+| [Smart-Explorer-Robot](https://github.com/Ganesh999-tech/Smart-Explorer-Robot) | PID heading control with IMU, stuck detection and sector scanning | C++, Arduino |
+| [VISOR](https://github.com/Ganesh999-tech/VISOR) | Camera-based odometry and recognition prototype | Python, OpenCV |
 
-🛰️ Engineering.Capabilities()
+## Skills
 
-    The Intelligence Layer: SINDy (Sparse Identification of Nonlinear Dynamics), SVD, FFT, PID & Kalman Filters.
+**Embedded:** C, STM32 (Cortex-M55/M7), ThreadX, NetX Duo, SPI/I2C/CAN/RS-485, Jetson Orin Nano  
+**Signals & control:** sensor calibration, drift compensation, FFT, PID, Kalman filters, SINDy, MATLAB  
+**ML:** PyTorch, 1D CNNs for sensor data, federated learning, anomaly detection  
+**Hardware & lab:** PCB design, LTspice, oscilloscope, instrument automation (PyVISA)
 
-    The Physical Layer: IC & MEMS Packaging, Semiconductor Materials, Thermal Management, and Reliability (MIL-STD-883).
+## Currently working on
 
-    Embedded Systems: NVIDIA Jetson Orin Nano, STM32 (Nucleo-H743ZI), Arduino RP2040.
+- 60 GHz FMCW radar signal processing (Infineon BGT60TR13C)
+- Analog fundamentals: op amps, transistor stages and ADC front ends, simulation vs. bench
 
-    Sensor Fusion: LiDAR SLAM, IMU Integration, and Lunar Telemetry Analysis.
-
-🧪 Ongoing_Research & Deployments
-
-    [Hardware-Aware AI]: Bridging MEMS Packaging physics with SINDy to create "Self-Aware" sensors that compensate for packaging-induced nonlinearities and thermal drift.
-
-    [SINDy-Nav AGV]: Developing a LiDAR-based autonomous vehicle using data-driven predictive control.
-
-    [Physics_Validation]: Validating pendulum dynamics by applying SINDy to raw IMU data from Google Pixel sensors.
-
-    [SINDy-Mass Estimation]: Developing a data-driven framework (Sparse Identification of Nonlinear Dynamics) for Mass Depletion Estimation in simulated aircraft. Identifying time-     varying plant dynamics to maintain control authority as mass decreases.
-
-🛠️ Hardware_Stack
-As an AIMS engineer, I focus on the intersection of Application Development, Hardware Integration, and Calibration. Here is how my skills map across the sensor lifecycle:
-
-| Lifecycle Stage | Optical & Acoustic (LiDAR, Ultrasonic) | MEMS & Inertial (IMUs) | Thermal (RTDs, Thermocouples) |
-| :--- | :--- | :--- | :--- |
-| **Integration & Interfacing** | I2C/SPI interfacing, Jetson/STM32 | PCB integration, Microcontroller wiring | Sensor placement, Telemetry acquisition |
-| **Application Development** | Point-cloud processing (SLAM), ROS 2 | Navigation (GNC), Sensor fusion, PID control | Environment monitoring, State estimation |
-| **Testing & Calibration** | Benchmarking, Distance validation | Thermal drift compensation, Allan variance | Thermomechanical analysis, Data-driven modeling (SINDy, FFT) |
-
-
-
-
-📊 System.Metrics()
-🌐 Connectivity
-
-    Location: Shanghai, China (USST Exchange) ➔ Coburg, Germany (M.Eng AIMS)
-
-    LinkedIn: Ganesh Yerramsetti
-
-    Status: Seeking Internship/Collaboration in Avionics, Semiconductor Systems, & Sensor Tech.
-
-System.exit(0); // Hardware is the ground truth; Math is the map.
+📫 [LinkedIn](https://www.linkedin.com/in/ganesh-yerramsetti-7a72043a7) · Ganeshyerramsetty999@gmail.com
