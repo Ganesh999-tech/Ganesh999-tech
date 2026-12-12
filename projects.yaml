@@ -1,0 +1,132 @@
+# Project map data for github.com/Ganesh999-tech
+# stages: 2 = core part of the project, 1 = partly, 0 = not involved
+# bandwidth_hz: approximate bandwidth of the project's main signal (order of magnitude)
+# status: done | progress
+stage_names: ["Sensor\n& AFE", "ADC /\ninstruments", "Real-time\nfirmware", "DSP &\nestimation", "ML &\ndata", "Tools &\nautomation"]
+domains:
+  Aerospace & GNC: "#2b6cb0"
+  Sensing & calibration: "#2f855a"
+  Mixed-signal & RF: "#c05621"
+  Robotics: "#6b46c1"
+  Machine learning: "#b83280"
+projects:
+  - name: Propulsion test-bench controller (Elara, private)
+    short: Test-bench controller
+    lane_offset: 0.3
+    label_side: right
+    repo: ""
+    domain: Aerospace & GNC
+    status: done
+    bandwidth_hz: 5
+    bw_note: "pressure loop, 10 Hz sampling"
+    stages: [2, 2, 2, 1, 0, 2]
+  - name: BMI270 thermal drift compensation
+    short: BMI270 drift
+    lane_offset: 0.25
+    label_side: right
+    repo: https://github.com/Ganesh999-tech/BMI270-Thermal-Drift-Compensation
+    domain: Sensing & calibration
+    status: done
+    bandwidth_hz: 25
+    bw_note: "IMU at 50 Hz"
+    stages: [2, 0, 2, 1, 0, 1]
+  - name: Multi-display load-cell scale (MakerMasti)
+    short: Load-cell scale
+    lane_offset: -0.3
+    label_side: left
+    repo: https://github.com/Ganesh999-tech/Maker_masti
+    domain: Sensing & calibration
+    status: done
+    bandwidth_hz: 5
+    bw_note: "HX711 24-bit ADC"
+    stages: [2, 2, 2, 0, 0, 0]
+  - name: Automated V-I characterisation (SCPI)
+    short: V-I automation
+    lane_offset: 0.3
+    label_side: right
+    repo: https://github.com/Ganesh999-tech/Computer_Based_Measurement_Control
+    domain: Sensing & calibration
+    status: done
+    bandwidth_hz: 0.1
+    bw_note: "DC sweeps"
+    stages: [0, 2, 0, 0, 0, 2]
+  - name: SINDy pendulum discovery
+    short: SINDy pendulum
+    lane_offset: -0.3
+    label_side: left
+    repo: https://github.com/Ganesh999-tech/SINDy-Pendulum-Discovery
+    domain: Aerospace & GNC
+    status: done
+    bandwidth_hz: 2
+    bw_note: "smartphone gyro"
+    stages: [1, 0, 0, 2, 1, 0]
+  - name: SINDy mass depletion (simulated aircraft)
+    short: SINDy mass depletion
+    lane_offset: 0.3
+    label_side: left
+    repo: https://github.com/Ganesh999-tech/Sparse-Identification-of-Nonlinear-Dynamics-for-Mass-Depletion
+    domain: Aerospace & GNC
+    status: done
+    bandwidth_hz: 0.5
+    bw_note: "simulated flight data"
+    stages: [0, 0, 0, 2, 1, 0]
+  - name: Lunar thermal anomaly detection (Chandrayaan-3)
+    short: Lunar thermal anomalies
+    lane_offset: 0
+    label_side: right
+    repo: https://github.com/Ganesh999-tech/Guidance_Navigation_Control
+    domain: Machine learning
+    status: done
+    bandwidth_hz: 0.00001
+    bw_note: "surface temperature, hours-days"
+    stages: [0, 0, 0, 1, 2, 0]
+  - name: FedSense federated learning across sensor sites
+    short: FedSense
+    lane_offset: 0
+    label_side: right
+    repo: https://github.com/Ganesh999-tech/fedsense
+    domain: Machine learning
+    status: done
+    bandwidth_hz: 20
+    bw_note: "9-channel IMU at 50 Hz"
+    stages: [0, 0, 0, 1, 2, 1]
+  - name: Smart Explorer Robot
+    short: Explorer robot
+    lane_offset: 0
+    label_side: right
+    repo: https://github.com/Ganesh999-tech/Smart-Explorer-Robot
+    domain: Robotics
+    status: done
+    bandwidth_hz: 10
+    bw_note: "PID heading loop"
+    stages: [1, 0, 2, 1, 0, 0]
+  - name: VISOR camera odometry and recognition
+    short: VISOR
+    lane_offset: -0.3
+    label_side: right
+    repo: https://github.com/Ganesh999-tech/VISOR
+    domain: Aerospace & GNC
+    status: done
+    bandwidth_hz: 15
+    bw_note: "camera frames"
+    stages: [1, 0, 0, 2, 1, 0]
+  - name: 60 GHz FMCW radar processing (Infineon BGT60TR13C)
+    short: 60 GHz radar
+    lane_offset: 0.25
+    label_side: left
+    repo: ""
+    domain: Mixed-signal & RF
+    status: progress
+    bandwidth_hz: 500000
+    bw_note: "beat signal after mixing (approx.)"
+    stages: [1, 1, 1, 2, 0, 0]
+  - name: Heterodyne ADC test bench (ADF4351, AD831, AD9226, Artix-7)
+    short: Heterodyne ADC bench
+    lane_offset: -0.25
+    label_side: left
+    repo: ""
+    domain: Mixed-signal & RF
+    status: progress
+    bandwidth_hz: 10000000
+    bw_note: "AD9226, 65 MSPS"
+    stages: [2, 2, 1, 2, 0, 1]
